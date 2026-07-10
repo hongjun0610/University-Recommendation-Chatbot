@@ -1,0 +1,12 @@
+Frame UM subclass of Public University
+Full Name: Universiti Malaya
+Short Name: UM
+Location: Kuala Lumpur, Malaysia
+Institution Type: Public University
+Main Fields: Medicine, Dentistry, Pharmacy, Engineering, Science, Business, Economics, Law, Computer Science, Education, Languages, Built Environment, Social Sciences
+Budget Level: Low to Medium
+Programmes: Foundation, Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: UM Scholarship
+Suitable For: Students who want a public university in Kuala Lumpur with broad academic fields and research-oriented learning
+Procedural Slot: RecommendUM() - Check Academic Result, Match Field, Recommend UM

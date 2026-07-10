@@ -1,0 +1,33 @@
+Frame: UNIVERSITY
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Varies
+Location: Varies
+Tuition Fee: Varies
+Scholarship: Varies
+Institution Type: Varies
+
+Frame Public University subclass of UNIVERSITY
+Funding Type: Government
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Location: Varies
+Tuition Fee: Low to Medium
+Scholarship: Varies
+Institution Type: Public University
+Procedural Slot: RecommendPublicUniversity() - Check Budget, Check Academic Result, Recommend Public University
+
+Frame UKM subclass of Public University
+Full Name: Universiti Kebangsaan Malaysia
+Short Name: UKM
+Location: Bangi, Selangor, Malaysia
+Main Fields: Medicine, Health Sciences, Engineering, Information Technology, Computer Science, Science, Business, Economics, Law, Education, Social Sciences, Islamic Studies
+Budget Level: Low to Medium
+Programmes: Foundation, Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: UKM Scholarship
+Suitable For: Students who want a Malaysian public university with strong national research, science, technology, medicine, law, and social science pathways
+Procedural Slot: RecommendUKM() - Check Academic Result, Match Field, Recommend UKM

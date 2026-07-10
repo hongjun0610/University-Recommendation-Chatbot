@@ -1,0 +1,33 @@
+Frame: UNIVERSITY
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Varies
+Location: Varies
+Tuition Fee: Varies
+Scholarship: Varies
+Institution Type: Varies
+
+Frame Public University subclass of UNIVERSITY
+Funding Type: Government
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Location: Varies
+Tuition Fee: Low to Medium
+Scholarship: Varies
+Institution Type: Public University
+Procedural Slot: RecommendPublicUniversity() - Check Budget, Check Academic Result, Recommend Public University
+
+Frame USM subclass of Public University
+Full Name: Universiti Sains Malaysia
+Short Name: USM
+Location: Penang, Malaysia
+Main Fields: Science, Medicine, Dentistry, Pharmacy, Engineering, Computer Science, Housing, Building and Planning, Arts, Communication, Education, Management, Social Sciences
+Budget Level: Low to Medium
+Programmes: Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: USM Scholarship
+Suitable For: Students who want a public university with strong science, medicine, pharmacy, engineering, computer science, arts, and research pathways
+Procedural Slot: RecommendUSM() - Check Academic Result, Match Field, Recommend USM

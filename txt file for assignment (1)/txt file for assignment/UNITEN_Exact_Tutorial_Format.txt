@@ -1,0 +1,33 @@
+Frame: UNIVERSITY
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Varies
+Location: Varies
+Tuition Fee: Varies
+Scholarship: Varies
+Institution Type: Varies
+
+Frame Private University subclass of UNIVERSITY
+Funding Type: Private
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Location: Varies
+Tuition Fee: Medium to High
+Scholarship: Varies
+Institution Type: Private University
+Procedural Slot: RecommendPrivateUniversity() - Check Interest, Check Budget, Recommend Private University
+
+Frame UNITEN subclass of Private University
+Full Name: Universiti Tenaga Nasional
+Short Name: UNITEN
+Location: Putrajaya and Pahang, Malaysia
+Main Fields: Electrical Engineering, Electronics Engineering, Mechanical Engineering, Civil Engineering, Computer Science, Information Technology, Software Engineering, Cybersecurity, Data Science, Business, Accounting, Finance, Economics, Energy
+Budget Level: Medium to High
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: UNITEN Scholarship
+Suitable For: Students interested in engineering, energy, computing, cybersecurity, data science, business, accounting, and finance
+Procedural Slot: RecommendUNITEN() - Check Student Interest, Match Programme, Recommend UNITEN

@@ -1,0 +1,109 @@
+UNIVERSITY RECOMMENDATION PRODUCTION RULES
+Knowledge Representation Method: Production Rules
+System: University Recommendation Expert System
+
+RULE 1 Budget Constraint Filtering
+IF user_budget is provided
+THEN filter university frames where Budget Level matches user_budget
+ELSE keep all university frames
+
+RULE 2 Public University Selection
+IF user_preferred_type = "Public University"
+THEN recommend UM, UKM, UPM, USM, UTM, IIUM
+
+RULE 3 Private University Selection
+IF user_preferred_type = "Private University"
+THEN recommend APU, MMU, Taylor's University, Sunway University, UTAR, UCSI University, HELP University, SEGi University, MSU, UNITEN, UniKL
+
+RULE 4 Low to Medium Budget Matching
+IF user_budget = "Low" OR user_budget = "Low to Medium"
+THEN recommend public universities: UM, UKM, UPM, USM, UTM, IIUM
+
+RULE 5 Medium Budget Matching
+IF user_budget = "Medium"
+THEN recommend UTAR and also consider public universities
+
+RULE 6 Medium to High Budget Matching
+IF user_budget = "Medium to High"
+THEN recommend APU, MMU, UCSI University, HELP University, SEGi University, MSU, UNITEN, UniKL
+
+RULE 7 High Budget Matching
+IF user_budget = "High"
+THEN recommend Taylor's University and Sunway University
+
+RULE 8 Computing and Information Technology Matching
+IF user_interest = "Computing" OR user_interest = "Information Technology" OR user_interest = "Computer Science"
+THEN recommend APU, MMU, UTM, UNITEN, UniKL, HELP University, Sunway University, UM, UKM, UPM, USM
+
+RULE 9 Artificial Intelligence and Data Science Matching
+IF user_interest = "Artificial Intelligence" OR user_interest = "Data Science"
+THEN recommend APU, UTM, UNITEN, Sunway University, MMU
+
+RULE 10 Cybersecurity Matching
+IF user_interest = "Cybersecurity"
+THEN recommend APU, MMU, UNITEN, UniKL, Taylor's University
+
+RULE 11 Software Engineering Matching
+IF user_interest = "Software Engineering"
+THEN recommend APU, UNITEN, UniKL, MMU
+
+RULE 12 Engineering and Technology Matching
+IF user_interest = "Engineering" OR user_interest = "Technology"
+THEN recommend UTM, UPM, MMU, UNITEN, UniKL, APU, UCSI University, SEGi University
+
+RULE 13 Business, Accounting and Finance Matching
+IF user_interest = "Business" OR user_interest = "Accounting" OR user_interest = "Finance" OR user_interest = "Management"
+THEN recommend UM, UKM, UPM, IIUM, APU, MMU, Taylor's University, Sunway University, UTAR, UCSI University, HELP University, SEGi University, MSU, UNITEN, UniKL
+
+RULE 14 Medicine and Health Sciences Matching
+IF user_interest = "Medicine" OR user_interest = "Health Sciences" OR user_interest = "Pharmacy" OR user_interest = "Nursing" OR user_interest = "Dentistry"
+THEN recommend UM, UKM, USM, IIUM, UCSI University, MSU, SEGi University
+
+RULE 15 Law Matching
+IF user_interest = "Law"
+THEN recommend UM, UKM, IIUM, MMU, Taylor's University, HELP University
+
+RULE 16 Education and Social Sciences Matching
+IF user_interest = "Education" OR user_interest = "Social Sciences" OR user_interest = "Psychology" OR user_interest = "Communication"
+THEN recommend UM, UKM, UPM, USM, IIUM, Taylor's University, Sunway University, HELP University, SEGi University, MSU, UCSI University
+
+RULE 17 Creative Media and Design Matching
+IF user_interest = "Design" OR user_interest = "Creative Media" OR user_interest = "Multimedia" OR user_interest = "Creative Arts"
+THEN recommend APU, MMU, Taylor's University, UCSI University, SEGi University, UniKL
+
+RULE 18 Hospitality and Tourism Matching
+IF user_interest = "Hospitality" OR user_interest = "Tourism"
+THEN recommend Taylor's University, Sunway University, UCSI University, SEGi University, MSU
+
+RULE 19 Agriculture and Environmental Field Matching
+IF user_interest = "Agriculture" OR user_interest = "Forestry" OR user_interest = "Veterinary Medicine" OR user_interest = "Environmental Studies" OR user_interest = "Biotechnology"
+THEN recommend UPM
+
+RULE 20 Islamic Studies or Islamic Values Matching
+IF user_interest = "Islamic Studies" OR user_preference = "Islamic Values"
+THEN recommend IIUM
+
+RULE 21 Location Matching
+IF user_location is provided
+THEN prioritize university frames where Location matches user_location
+ELSE do not filter by location
+
+RULE 22 Scholarship Matching
+IF user_need_scholarship = "Yes"
+THEN show the Scholarship slot from the recommended university frames
+
+RULE 23 Result and Entry Requirement Handling
+IF user_academic_result is provided
+THEN explain that Entry Requirement varies by programme and advise user to check the selected university programme requirement
+
+RULE 24 Final Recommendation Selection
+IF more than one university matches
+THEN display the top 3 recommendations with reason based on Interest, Budget Level, Institution Type, Location, and Scholarship
+
+RULE 25 No Match Handling
+IF no university frame matches the user input
+THEN ask the user to provide interest, budget level, preferred university type, or preferred location
+
+END PRODUCTION RULES
+Total Rules: 25
+Representation Method: Production Rules (IF-THEN)

@@ -1,0 +1,33 @@
+Frame: UNIVERSITY
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Varies
+Location: Varies
+Tuition Fee: Varies
+Scholarship: Varies
+Institution Type: Varies
+
+Frame Public University subclass of UNIVERSITY
+Funding Type: Government
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Location: Varies
+Tuition Fee: Low to Medium
+Scholarship: Varies
+Institution Type: Public University
+Procedural Slot: RecommendPublicUniversity() - Check Budget, Check Academic Result, Recommend Public University
+
+Frame UPM subclass of Public University
+Full Name: Universiti Putra Malaysia
+Short Name: UPM
+Location: Serdang, Selangor, Malaysia
+Main Fields: Agriculture, Forestry, Veterinary Medicine, Science, Engineering, Computer Science, Information Technology, Business, Economics, Education, Food Science, Biotechnology, Environmental Studies
+Budget Level: Low to Medium
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: UPM Scholarship
+Suitable For: Students interested in agriculture, science, biotechnology, engineering, IT, education, business, and research-related fields
+Procedural Slot: RecommendUPM() - Check Academic Result, Match Field, Recommend UPM

@@ -1,0 +1,33 @@
+Frame: UNIVERSITY
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Varies
+Location: Varies
+Tuition Fee: Varies
+Scholarship: Varies
+Institution Type: Varies
+
+Frame Public University subclass of UNIVERSITY
+Funding Type: Government
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Location: Varies
+Tuition Fee: Low to Medium
+Scholarship: Varies
+Institution Type: Public University
+Procedural Slot: RecommendPublicUniversity() - Check Budget, Check Academic Result, Recommend Public University
+
+Frame IIUM subclass of Public University
+Full Name: International Islamic University Malaysia
+Short Name: IIUM
+Location: Gombak, Selangor and other campuses in Malaysia
+Main Fields: Islamic Revealed Knowledge, Human Sciences, Law, Economics, Business, Engineering, Information Technology, Computer Science, Medicine, Dentistry, Pharmacy, Nursing, Architecture, Education, Languages
+Budget Level: Low to Medium
+Programmes: Foundation, Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: IIUM Scholarship
+Suitable For: Students who want a public university with Islamic values, international environment, and programmes in law, business, IT, engineering, health sciences, architecture, and humanities
+Procedural Slot: RecommendIIUM() - Check Academic Result, Match Field, Recommend IIUM

@@ -1,0 +1,33 @@
+Frame: UNIVERSITY
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Varies
+Location: Varies
+Tuition Fee: Varies
+Scholarship: Varies
+Institution Type: Varies
+
+Frame Public University subclass of UNIVERSITY
+Funding Type: Government
+Students: Yes
+Lecturers: Yes
+Function: Provide Higher Education
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Location: Varies
+Tuition Fee: Low to Medium
+Scholarship: Varies
+Institution Type: Public University
+Procedural Slot: RecommendPublicUniversity() - Check Budget, Check Academic Result, Recommend Public University
+
+Frame UTM subclass of Public University
+Full Name: Universiti Teknologi Malaysia
+Short Name: UTM
+Location: Johor Bahru, Johor and Kuala Lumpur, Malaysia
+Main Fields: Engineering, Built Environment, Surveying, Architecture, Computing, Information Technology, Data Science, Artificial Intelligence, Business, Management, Science, Education, Technology
+Budget Level: Low to Medium
+Programmes: Foundation, Diploma, Degree, Master, PhD
+Entry Requirement: Varies by programme
+Scholarship: UTM Scholarship
+Suitable For: Students interested in engineering, technology, computing, AI, data science, architecture, built environment, and technical research fields
+Procedural Slot: RecommendUTM() - Check Academic Result, Match Field, Recommend UTM
